@@ -1,0 +1,21 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "Dockerfile",
+  "README.md",
+  "app.py",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "static",
+  "static/index.html"
+ ],
+ "generated_utc": "2026-11-26T23:34:07Z",
+ "head": "bc6cb3df0b16b09f509958d8cf3b33518f02a42e",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/szl-chief-engineer",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
