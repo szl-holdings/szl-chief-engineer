@@ -1,59 +1,67 @@
 {
-  "files": {
-    "Dockerfile": {
-      "bytes": 248,
-      "sha256": "352312abb309d37f08d60c9b793e335975553dd643c2241a06179dce149a41ca"
-    },
-    "README.md": {
-      "bytes": 3772,
-      "sha256": "a40b15ede9ab5ef36d7029af2a543ba9d1add554ff5b1edc9abb8e255a1ed29c"
-    },
-    "app.py": {
-      "bytes": 17615,
-      "sha256": "b19f50f90440926fefe9a48f59214270251db717abb30a9a003a231f28763833"
-    },
-    "assets/holo_stats_3d.svg": {
-      "bytes": 6087,
-      "sha256": "b8e91651ab54ea508c38ac7b5252680ff28a2089c841348d346996e2e426f0df"
-    },
-    "assets/szl-card/mesh-receipts.svg": {
-      "bytes": 6007,
-      "sha256": "e2ec8f99d35ccdaa3a2a7d2efc1551f186e53012ff84b56dbc994b36fef659db"
-    },
-    "assets/szl-card/org-context.svg": {
-      "bytes": 1744,
-      "sha256": "cd7090a350bed6168133489b1f97e4968c0320d8961fec08e7d9950bfd6ea23f"
-    },
-    "holo/banner.svg": {
-      "bytes": 2009,
-      "sha256": "16b8b8b56fe3fae8f4d0e539be9556fbc5df1b763e2e801c1c7f7c29add8c21b"
-    },
-    "holo/chain.svg": {
-      "bytes": 2256,
-      "sha256": "28af9a4dd55a592e8e12f53c8135de7bf5d6f807e03abaa5e08227fd11fb7c97"
-    },
-    "holo/holo-manifest-v1-1.json": {
-      "bytes": 499,
-      "sha256": "d2f5fa2eb4e5052e5050dfaa831892aee6f8d83949e128f4e0698a73343c880a"
-    },
-    "holo/holo-manifest-v1-1.json.sig": {
-      "bytes": 294,
-      "sha256": "eb9388fe7ec4fe1f4c60fefb11e731c30da978dc086f0b788ce8bd60055cf2f2"
-    },
-    "holo/metrics.svg": {
-      "bytes": 3973,
-      "sha256": "5448eba05f57d8dda7b355c9147a7658e81a5ef4692dce78a8adcbff7ff6911b"
-    },
-    "holo/receipt-chain-3d-v1-1.svg": {
-      "bytes": 2062,
-      "sha256": "c021ca6a8cc6aa9adfbb5d093c073902fadf221e5bb3358113e479002d01e09f"
-    },
-    "static/index.html": {
-      "bytes": 15376,
-      "sha256": "cb5b6b393071eba9e9d12690a2cb117d8a0b2d5b0793cff246a9b9450bd43603"
-    }
+ "source": "SZLHOLDINGS/szl-chief-engineer",
+ "schema": "space-lock/v1",
+ "revision": "1829944d72283193a56b864c14209459a0d45761",
+ "files": {
+  "Dockerfile": {
+   "bytes": 248,
+   "sha256": "352312abb309d37f08d60c9b793e335975553dd643c2241a06179dce149a41ca"
   },
-  "revision": "382b8e93b5ad9df983ce448585995a57d14c588b",
-  "schema": "space-lock/v1",
-  "source": "SZLHOLDINGS/szl-chief-engineer"
+  "README.md": {
+   "bytes": 3772,
+   "sha256": "a40b15ede9ab5ef36d7029af2a543ba9d1add554ff5b1edc9abb8e255a1ed29c"
+  },
+  "app.py": {
+   "bytes": 17615,
+   "sha256": "b19f50f90440926fefe9a48f59214270251db717abb30a9a003a231f28763833"
+  },
+  "assets/holo_stats_3d.svg": {
+   "bytes": 6087,
+   "sha256": "b8e91651ab54ea508c38ac7b5252680ff28a2089c841348d346996e2e426f0df"
+  },
+  "assets/szl-card/mesh-receipts.svg": {
+   "bytes": 6007,
+   "sha256": "e2ec8f99d35ccdaa3a2a7d2efc1551f186e53012ff84b56dbc994b36fef659db"
+  },
+  "assets/szl-card/org-context.svg": {
+   "bytes": 1744,
+   "sha256": "cd7090a350bed6168133489b1f97e4968c0320d8961fec08e7d9950bfd6ea23f"
+  },
+  "holo/banner.svg": {
+   "bytes": 2009,
+   "sha256": "16b8b8b56fe3fae8f4d0e539be9556fbc5df1b763e2e801c1c7f7c29add8c21b"
+  },
+  "holo/chain.svg": {
+   "bytes": 2256,
+   "sha256": "28af9a4dd55a592e8e12f53c8135de7bf5d6f807e03abaa5e08227fd11fb7c97"
+  },
+  "holo/holo-manifest-v1-1.json": {
+   "bytes": 499,
+   "sha256": "d2f5fa2eb4e5052e5050dfaa831892aee6f8d83949e128f4e0698a73343c880a"
+  },
+  "holo/holo-manifest-v1-1.json.sig": {
+   "bytes": 294,
+   "sha256": "eb9388fe7ec4fe1f4c60fefb11e731c30da978dc086f0b788ce8bd60055cf2f2"
+  },
+  "holo/metrics.svg": {
+   "bytes": 3973,
+   "sha256": "5448eba05f57d8dda7b355c9147a7658e81a5ef4692dce78a8adcbff7ff6911b"
+  },
+  "holo/receipt-chain-3d-v1-1.svg": {
+   "bytes": 2062,
+   "sha256": "c021ca6a8cc6aa9adfbb5d093c073902fadf221e5bb3358113e479002d01e09f"
+  },
+  "static/index.html": {
+   "bytes": 15647,
+   "sha256": "854beae7d4cee797a6111b61cfd9edde77d4db6a7e8fe3aad4b4f7985bedb462"
+  },
+  "static/szl-space-hologram.css": {
+   "bytes": 21086,
+   "sha256": "33583ba8682a07b2eca6234891abdf5b30f51ec2c93958d49f81b7b117cd0a07"
+  },
+  "static/szl-space-hologram.js": {
+   "bytes": 27716,
+   "sha256": "935b9240e58873f9a6b9fdb37290df12e487008da78777091a64597d3aa49508"
+  }
+ }
 }
