@@ -18,6 +18,10 @@ license: apache-2.0
 
 # SZL Chief Engineer
 <!-- HOLO3D:v1 -->
+## Scope and data boundary
+
+The repository reads the latest public GitHub Actions runs for four tier-0 repositories, probes the estate honesty bus and compute plane, and writes signed JSON receipts. It does not watch other repositories, fix CI, review pull requests, or find bugs. A non-clinical designation and any PHI or patient-data boundary are UNKNOWN.
+
 ## SZL Holo-Stats 3D
 
 ![SZL Holo-Stats 3D](assets/holo_stats_3d.svg)
