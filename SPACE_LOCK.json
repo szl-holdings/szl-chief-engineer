@@ -1,15 +1,15 @@
 {
  "source": "SZLHOLDINGS/szl-chief-engineer",
  "schema": "space-lock/v1",
- "revision": "1829944d72283193a56b864c14209459a0d45761",
+ "revision": "491c3384e14f60a915b1e3656e856c31f3982c19",
  "files": {
   "Dockerfile": {
    "bytes": 248,
    "sha256": "352312abb309d37f08d60c9b793e335975553dd643c2241a06179dce149a41ca"
   },
   "README.md": {
-   "bytes": 3772,
-   "sha256": "a40b15ede9ab5ef36d7029af2a543ba9d1add554ff5b1edc9abb8e255a1ed29c"
+   "bytes": 4132,
+   "sha256": "8409c84b0b48d8f99006df5c191be8a8231118dd13e728f4f528ba1be66d2c94"
   },
   "app.py": {
    "bytes": 17615,
