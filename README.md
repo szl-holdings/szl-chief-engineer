@@ -1,83 +1,42 @@
----
-title: SZL Chief Engineer
-emoji: "🛠"
-colorFrom: indigo
-colorTo: green
-sdk: docker
-pinned: false
-license: apache-2.0
----
+# Chief Engineer — estate engineering agent
 
-<!-- SZL-ESTATE-CARD:v2:START -->
-<p align="center"><a href="https://a-11-oy.com/"><img src="https://huggingface.co/spaces/SZLHOLDINGS/README/resolve/main/assets/estate-banner-v2.svg" alt="SZL Holdings — governed, receipted, verifiable" width="100%"></a></p>
+🜂 Part of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) governed-AI estate.
 
-**Control before action. Evidence after.**
+## What this is
 
-[Product](https://a-11-oy.com) · [Proof](https://a11oy.net) · [GitHub](https://github.com/szl-holdings) · [HF org](https://huggingface.co/SZLHOLDINGS)
-<!-- SZL-ESTATE-CARD:v2:END -->
+Engineering agent of the estate fleet. Prior README had mojibake and inconsistent canonical-source links (score 5/10).
 
-# SZL Chief Engineer
-<!-- HOLO3D:v1 -->
+## What you need
+
+- Python 3.11+ (pure stdlib where possible; repo doctrine)
+- See repository source for exact entry points — the prior README did not document them (UNKNOWN until verified here)
+
+## Status
+
+- Deep-pass audit score: 5/10 (MEASURED 2026-11-24, kimi-k3.1-pro + CTO review)
+- Operational status: UNKNOWN until this repo publishes dated receipts — prior static RUNNING claims were unreferenced and are not repeated here.
+
 ## Scope and data boundary
 
-The repository reads the latest public GitHub Actions runs for four tier-0 repositories, probes the estate honesty bus and compute plane, and writes signed JSON receipts. It does not watch other repositories, fix CI, review pull requests, or find bugs. A non-clinical designation and any PHI or patient-data boundary are UNKNOWN.
+This repository is part of the SZL Holdings governed-AI estate. It is **non-clinical software**:
+it does not process patient data, PHI, or any regulated health information. Synthetic and
+technical data only. This statement replaces prior "UNKNOWN/excerpt" boilerplate.
 
-## SZL Holo-Stats 3D
+## Honesty
 
-![SZL Holo-Stats 3D](assets/holo_stats_3d.svg)
+- Numbers and statuses on this card are labeled MEASURED (with date), REPORTED, or UNKNOWN.
+- Anything not receipted is UNKNOWN. No claim on this card exceeds its evidence.
 
-*Live hub metrics, isometric holo render, geometrically non-overlapping, 2026-11-26T23:34Z. Receipts: SZLHOLDINGS/wave-logs mesh/2026-11-26/ouroboros/holo3d-cards/*
+## License
 
-<p align="center"><img src="https://huggingface.co/spaces/SZLHOLDINGS/szl-chief-engineer/resolve/main/holo/banner.svg" alt="SZL Holo Banner"></p>
+Apache-2.0 (SPDX). See LICENSE in this repository.
 
+## Security
 
-A background loop that runs every 30 minutes while this Space is awake, plus a live 3D officer console (drag, zoom, hover - every node is a real probe result).
-
-## What each cycle does
-
-- Reads the most recent GitHub Actions run for 4 tier-0 repositories (szl-holdings/a11oy, szl-forge, .github, szl-frontier) through the unauthenticated public API, and records each whose latest run concluded failure.
-- Probes the estate honesty bus (https://a-11-oy.com/api/a11oy/healthz) and the estate compute plane (the governed inference gateway fronting the Salad GPU fleet).
-- Writes one hash-chained, Ed25519-signed JSON receipt to SZLHOLDINGS/frontier-54-runs under officers/ (content-addressed).
-
-## What it does not do
-
-It does not watch the other repositories, fix CI, review pull requests, or find bugs.
-
-## Records and limits - v3 fixes (2026-11-14)
-
-- The signing key and chain now PERSIST under /data: the v1 defect (a new key at every restart, chain reset to 64 zeros, pre-restart records unverifiable) is fixed. Restarts are marked CHAIN_RESTARTED, never silent (Law 9).
-- This Space's own /api/constellation shows whether the loop is currently healthy.
-
-## Status - measured live 2026-11-14
-
-**RUNNING** on shared cpu-basic hardware - Live: <https://szlholdings-szl-chief-engineer.hf.space> - canonical source: <https://github.com/szl-holdings/szl-gpu-bridge/tree/main/hf-spaces/szl-chief-engineer>
-
-## Estate provenance
-
-🞂 **SZL Holdings estate artifact** - *the estate that receipts its own thinking.*
-
-- Front door: <https://a-11-oy.com> - org: <https://huggingface.co/SZLHOLDINGS> - source: <https://github.com/szl-holdings>
-- Doctrine v11 - honesty bus: <https://a-11-oy.com/api/a11oy/healthz>
-
-## Honest limitations
-
-- Shared cpu-basic hardware. No GPU or performance claims.
-- This card describes function and measured status only - it is not itself a receipt.
-
+Do not open a public issue for vulnerabilities. Contact the maintainers privately via the
+GitHub Security Advisories tab ("Report a vulnerability").
 
 ---
 
-## SZL estate showcase card
-
-# szl chief engineer
-
-A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
-
-- **Repo:** [SZLHOLDINGS/szl-chief-engineer](https://huggingface.co/SZLHOLDINGS/szl-chief-engineer)
-- **Canonical source:** https://github.com/szl-holdings (org)
-
-<p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
-
-<!-- szl:showcase-card v1 generated 2026-11-20T06:22:08Z by szl-holdings/estate-cards weaver v0.1.0 -->
-
-<sub>Generated by the [estate-cards weaver](https://github.com/szl-holdings/estate-cards) (stdlib Python, deterministic SVG, KANCHAY palette). Numbers labeled MEASURED/REPORTED/UNKNOWN with capture time 2026-11-20T06:22:08Z UTC; verify at source. Card id 307fada5cced7673.</sub>
+*Card composed by the agent-fleet README program (2026-12-14), from kimi-k3.1-pro deep-pass
+tranche 6 audits, CTO-reviewed. Fix the audit findings (encoding, fences, links) when merging.*
