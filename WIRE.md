@@ -8,4 +8,4 @@ The LAP148 serialization error replaced some files with a 15-byte JavaScript obj
 
 Run `python3 -I -B tools/check_mirror.py` to compare the committed mirror with its lock. This does not attest the running service or track a moving Hub branch. To update, review a pinned Space revision, compare the full set of Git blob bytes, and update the lock and content together.
 
-The upstream application lives in [szl-gpu-bridge](https://github.com/szl-holdings/szl-gpu-bridge/tree/main/hf-spaces/szl-chief-engineer). This snapshot describes the deployed copy; upstream parity is a separate check.
+The upstream application lives in szl-gpu-bridge (`szl-holdings/szl-gpu-bridge/tree/main/hf-spaces/szl-chief-engineer`, private repository; link removed). This snapshot describes the deployed copy; upstream parity is a separate check.

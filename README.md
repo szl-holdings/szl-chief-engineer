@@ -50,7 +50,7 @@ It does not watch the other repositories, fix CI, review pull requests, or find 
 
 ## Status - measured live 2026-11-14
 
-**RUNNING** on shared cpu-basic hardware - Live: <https://szlholdings-szl-chief-engineer.hf.space> - canonical source: <https://github.com/szl-holdings/szl-gpu-bridge/tree/main/hf-spaces/szl-chief-engineer>
+**RUNNING** on shared cpu-basic hardware - Live: <https://szlholdings-szl-chief-engineer.hf.space> - canonical source: `szl-holdings/szl-gpu-bridge/tree/main/hf-spaces/szl-chief-engineer` (private repository; link removed)
 
 ## Estate provenance
 
