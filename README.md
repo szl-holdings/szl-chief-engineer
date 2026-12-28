@@ -73,7 +73,7 @@ It does not watch the other repositories, fix CI, review pull requests, or find 
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/szl-chief-engineer](https://huggingface.co/SZLHOLDINGS/szl-chief-engineer)
+- **Repo:** [SZLHOLDINGS/szl-chief-engineer](https://huggingface.co/spaces/SZLHOLDINGS/szl-chief-engineer)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
