@@ -2,6 +2,11 @@
  "source": "SZLHOLDINGS/szl-chief-engineer",
  "schema": "space-lock/v1",
  "revision": "491c3384e14f60a915b1e3656e856c31f3982c19",
+ "readme_projection": {
+  "schema": "private-source-link/v1",
+  "occurrences": 1,
+  "rendered_sha256": "2826e20f4787424bd0de3a43261cb80929bb25d1f5e998b324a8b84dec7016d7"
+ },
  "files": {
   "Dockerfile": {
    "bytes": 248,
